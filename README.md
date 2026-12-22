@@ -1,1 +1,1 @@
-# ru-apps
+by @moruy
